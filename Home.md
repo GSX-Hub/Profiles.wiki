@@ -6,4 +6,4 @@ We're glad to see you here! Our mission is to make installing GSX profiles the l
 The wiki is the fountain of knowledge. Please see our Table of Contents below:
 
 Table of Contents
-* [Contributing a GSX Profile]()
+* [Contributing a GSX Profile](https://github.com/GSX-Hub/Profiles/wiki/Contribute-your-GSX-Profile)
