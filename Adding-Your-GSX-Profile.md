@@ -27,7 +27,7 @@ In order to make contributing straight-forward, we've compiled a list of prerequ
 
 ***
 
-### Creating a branch
+## Creating a branch
 
 1. Inside of GitHub Desktop, ensure that the 'Current repository' is `Profiles`, the 'Current branch' is `main` and select `New Branch`.
 ![image](https://github.com/user-attachments/assets/47f7f79a-fc73-42bf-97db-430d2700184b)
@@ -43,7 +43,7 @@ Now that you have created the branch, we can start to add the profile to the rep
 
 ***
 
-# Preparing the folder
+## Preparing the folder
 
 Now that we have cloned the repository we can now create the folder which our profile will be in.
 
@@ -63,7 +63,9 @@ Your folder should look like this:
 
 ![explorer_QvUHv5g4Cm](https://github.com/user-attachments/assets/dca01d34-b29c-438c-88ed-c6d437ea9bb4)
 
-# Uploading Files
+***
+
+## Uploading Files
 
 With the folder setup, you can now add your profile files.
 
@@ -77,14 +79,16 @@ See example below:
 
 ![notepad++_6i0nWdMtet](https://github.com/user-attachments/assets/3a26b3a8-d0fe-4ea2-99e6-bd5868996554)
 
-# Modifying `profile.json`
+***
+
+### Modifying `profile.json`
 
 ![notepad++_bQTwzXZ7ae](https://github.com/user-attachments/assets/376b895f-4916-47b0-91cc-548d0a6238b7)
 
 The included file is filled out to help.
 Here is every entry explained and what is required:
 
-### Main
+#### Main
 | Entry | Description | Parameters |
 | --- | ----------- | ----------- | 
 | ProfileICAO | The 4 Letter ICAO code for the profile. | Uppercase Preferred |
@@ -92,7 +96,7 @@ Here is every entry explained and what is required:
 | Creator | Original Creator | -- |
 | Version | Current version profile number | -- |
 
-### Configurations
+#### Configurations
 Important section if you have multiple configurations (i.e. multiple .ini or .py files)
 | Entry | Description | Parameters |
 | --- | ----------- | ----------- | 
@@ -100,7 +104,7 @@ Important section if you have multiple configurations (i.e. multiple .ini or .py
 | Files | List of files that are required for the configuration | -- |
 | FileName | The exact name of the required file | **Case-Sensitive. Must match** |
 
-### Changelog
+#### Changelog
 | Entry | Description | Parameters |
 | --- | ----------- | ----------- | 
 | Version | -- | -- |
@@ -111,18 +115,22 @@ Important section if you have multiple configurations (i.e. multiple .ini or .py
 
 ![notepad++_xvxOTsUIsy](https://github.com/user-attachments/assets/48a81106-05b7-493f-a0cf-0e1f5eb3e4dd)
 
-## Multiple Configurations
+### Multiple Configurations
 
 A good example for multiple configurations is [EDDM (SimonTricks)](https://github.com/GSX-Hub/Profiles/blob/main/Airports/EDDM%20(Simwings)/profile.json)
 
-# Modifying `Information.md`
+***
+
+## Modifying `Information.md`
 
 ![TftGVtUYvQ](https://github.com/user-attachments/assets/b7ba3e99-4e2c-49df-809b-5fe4aa9b02bb)
 
 `Information.md` is a markdown file that will display within the application.
 Please refer to this [file]() to see what markdown features are supported.
 
-# Ready to Upload?
+***
+
+## Ready to Upload?
 Feel you've forgotten or messed something up? Don't worry - it will be checked before it goes live.
 
 1. Open GitHub Desktop and notice the list of changes on the left-hand side. You can go through them and check to see if it has detected all your changes. If anything is missing, double check you have saved the file.
@@ -148,8 +156,12 @@ When you are happy, submit the PR by clicking `Create Pull Request`.
 
 🎉Whoop! You've submitted your first profile to GSXHub 🎉
 
-# Checks
+***
+
+## Checks
 Now you've successfully submitted your first Pull Request with your profile, it requires _at least_ one senior moderator to check and ensure everything complies. They are notified of a new request so there's no need to ping via Discord. If there are any problems, they will contact you within the PR. This can take up to 48 hours depending on their availability.
 
-# Questions?
+***
+
+## Questions?
 Struggling with something? Please contact us via the [GSX Community Discord](https://discord.gg/ubCkJQS6Mj)
