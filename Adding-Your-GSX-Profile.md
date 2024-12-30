@@ -137,7 +137,7 @@ A good example for multiple configurations is [EDDM (SimonTricks)](https://githu
 ![TftGVtUYvQ](https://github.com/user-attachments/assets/b7ba3e99-4e2c-49df-809b-5fe4aa9b02bb)
 
 `Information.md` is a markdown file that will display within the application.
-Please refer to this [file]() to see what markdown features are supported.
+Please refer to this [file](https://github.com/GSX-Hub/Profiles/blob/main/.github/Compatible_Markdown.md) to see what markdown features are supported.
 
 ### Adding your license
 
