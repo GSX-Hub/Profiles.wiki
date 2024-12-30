@@ -1,16 +1,15 @@
 # Licensing
 Whilst the word "licensing" may seem quite daunting this page should clarify what you (the creator / contributor) are signing up for.
 
-By submitting / uploading your profile to GSXHub, your work is subject to the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+By submitting / uploading your profile to GSXHub, your work is subject to the [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/) | CC BY-NC 4.0.
 
-> "This license requires that reusers give credit to the creator. It allows reusers to distribute, remix, adapt, and build upon the material in any medium or format, for noncommercial purposes only. If others modify or adapt the material, they must license the modified material under identical terms."
+> "This license requires that reusers give credit to the creator. It allows reusers to distribute, remix, adapt, and build upon the material in any medium or format, for noncommercial purposes only."
 
 ***
 
 **In short:**
 * Credit must be given to you, the creator. 
-* Only noncommercial use of your work is permitted. 
-* Adaptations must be shared under the same terms.
+* Only noncommercial use of your work is permitted.
 
 We have chosen this license since GSXHub operates on a non-profit basis, meaning we will not make revenue from your profiles or the application. This is a project for the community, and we certainly have no intention of sticking any paywalls to access GSXHub.
 
