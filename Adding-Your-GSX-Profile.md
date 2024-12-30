@@ -6,6 +6,10 @@ We've broken down how to add your profile into very easy steps, so even if you'r
 <br>
 
 ## Getting Started
+> [!IMPORTANT]
+> Before reading on, please ensure you have read and understood the [licensing agreement](https://github.com/GSX-Hub/Profiles/wiki/Licensing-Agreement) that GSXHub operates. 
+> Should you have any questions regarding this, please contact us via the GSX Community discord.
+
 ### Prerequisites
 In order to make contributing straight-forward, we've compiled a list of prerequisites:
 * [GitHub Desktop](https://desktop.github.com/download/) - Install and login with GitHub
