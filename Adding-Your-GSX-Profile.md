@@ -18,12 +18,21 @@ In order to make contributing straight-forward, we've compiled a list of prerequ
 
 ### Clone the Repository
 1. Head over to the [Main Page](https://github.com/GSX-Hub/Profiles)
-2. Clone the repository by selecting `<> Code` -> `Open with GitHub Desktop` 
-![GSX Profile Home](https://github.com/user-attachments/assets/68ab48ed-149a-4162-aca3-8abecc9d017a)
+2. Fork the repository by selecting `Fork` on the top bar
+![HWMxlo6TzW](https://github.com/user-attachments/assets/c1598236-9fee-4769-a4af-4c146c254ea4)
+
+2. Clone your fork by selecting `<> Code` -> `Open with GitHub Desktop`. 
+![yD42CPEp90](https://github.com/user-attachments/assets/ac81bfd1-2fb1-4a19-b015-7c44eecee6cb)
+> [!IMPORTANT]
+> Make sure it says `forked from GSX-Hub/Profiles` in the top left-hand corner before cloning it.
 
 3. Choose a suitable location to clone the repository to. We recommend you choose an easily accessible location such as (Documents).
 
-![image](https://github.com/user-attachments/assets/fa5c1373-bdd9-46b5-9dbf-03b1f38de088)
+![NVIDIA_Overlay_TQ4KW2cGkE](https://github.com/user-attachments/assets/7ae3ce81-0510-4e0e-85f0-d2a5eee95826)
+
+4. Select `To contribute to the parent project`
+
+![NVIDIA_Overlay_NxFhax8vMi](https://github.com/user-attachments/assets/c5ad042f-43f3-4b46-bee3-955b629b5ef8)
 
 ***
 
