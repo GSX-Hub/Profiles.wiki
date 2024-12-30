@@ -5,7 +5,9 @@ By submitting / uploading your profile to GSXHub, your work is subject to the [C
 
 > "This license requires that reusers give credit to the creator. It allows reusers to distribute, remix, adapt, and build upon the material in any medium or format, for noncommercial purposes only. If others modify or adapt the material, they must license the modified material under identical terms."
 
-### In short:
+***
+
+**In short:**
 * Credit must be given to you, the creator. 
 * Only noncommercial use of your work is permitted. 
 * Adaptations must be shared under the same terms.
