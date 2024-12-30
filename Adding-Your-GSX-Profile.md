@@ -43,4 +43,113 @@ Now that you have created the branch, we can start to add the profile to the rep
 
 ***
 
+# Preparing the folder
+
+Now that we have cloned the repository we can now create the folder which our profile will be in.
+
+1. Navigate to the folder which you selected back in [Clone the Repository](https://github.com/GSX-Hub/Profiles/wiki/Adding-Your-GSX-Profile/_edit#clone-the-repository) step. In my case, this will be `Documents\GitHub\Profiles`.
+
+You should be presented with the repository files such as `availprofiles.json` and the `Airports` folder.
+![explorer_irBTOL4F8c](https://github.com/user-attachments/assets/8beacd80-81a4-422f-8947-1cacd055ef7a)
+
+2. Navigate to the `Template` folder and copy the folder named `ICAO (Developer)` to the `Airports` folder. Contained within `ICAO (Developer)` is all the necessary files required to host on GSXHub.
+
+3. Rename the `ICAO (Developer)` you've just copied to `Airports` using the standard format. Examples: `EGNX (Pyreegue)` `EDDM (SimonTricks)`
+![explorer_vstiDpFY33](https://github.com/user-attachments/assets/c4a328ed-55b2-49ad-af64-3f963847e0b0)
+
+For this demonstration, we'll use the example `EFOU (M'M Simulations)`.
+
+Your folder should look like this:
+
+![explorer_QvUHv5g4Cm](https://github.com/user-attachments/assets/dca01d34-b29c-438c-88ed-c6d437ea9bb4)
+
 # Uploading Files
+
+With the folder setup, you can now add your profile files.
+
+![9PHBkEZmpm](https://github.com/user-attachments/assets/d81f3902-70fe-4b41-beec-f547ea2e4309)
+
+1. Remove the placeholder file `Install Profiles Here.txt`.
+2. Add your `.ini` and `.py` files.
+
+3. You must add the following line to all your files indicating the file's current version: `version = X.X`
+See example below:
+
+![notepad++_6i0nWdMtet](https://github.com/user-attachments/assets/3a26b3a8-d0fe-4ea2-99e6-bd5868996554)
+
+# Modifying `profile.json`
+
+![notepad++_bQTwzXZ7ae](https://github.com/user-attachments/assets/376b895f-4916-47b0-91cc-548d0a6238b7)
+
+The included file is filled out to help.
+Here is every entry explained and what is required:
+
+### Main
+| Entry | Description | Parameters |
+| --- | ----------- | ----------- | 
+| ProfileICAO | The 4 Letter ICAO code for the profile. | Uppercase Preferred |
+| Scenery | Scenery Developer | -- |
+| Creator | Original Creator | -- |
+| Version | Current version profile number | -- |
+
+### Configurations
+Important section if you have multiple configurations (i.e. multiple .ini or .py files)
+| Entry | Description | Parameters |
+| --- | ----------- | ----------- | 
+| ConfigName | Name of the configuration | Uppercase Preferred |
+| Files | List of files that are required for the configuration | -- |
+| FileName | The exact name of the required file | **Case-Sensitive. Must match** |
+
+### Changelog
+| Entry | Description | Parameters |
+| --- | ----------- | ----------- | 
+| Version | -- | -- |
+| ChangesURL | URL for link to changes | Can be empty |
+| Date | Date of Update | Format: YYYY-MM-DD |
+
+✅ Here is the finished demonstration example:
+
+![notepad++_xvxOTsUIsy](https://github.com/user-attachments/assets/48a81106-05b7-493f-a0cf-0e1f5eb3e4dd)
+
+## Multiple Configurations
+
+A good example for multiple configurations is [EDDM (SimonTricks)](https://github.com/GSX-Hub/Profiles/blob/main/Airports/EDDM%20(Simwings)/profile.json)
+
+# Modifying `Information.md`
+
+![TftGVtUYvQ](https://github.com/user-attachments/assets/b7ba3e99-4e2c-49df-809b-5fe4aa9b02bb)
+
+`Information.md` is a markdown file that will display within the application.
+Please refer to this [file]() to see what markdown features are supported.
+
+# Ready to Upload?
+Feel you've forgotten or messed something up? Don't worry - it will be checked before it goes live.
+
+1. Open GitHub Desktop and notice the list of changes on the left-hand side. You can go through them and check to see if it has detected all your changes. If anything is missing, double check you have saved the file.
+
+2. Name your commit. Since this is your first commit of the profile, I highly recommend naming it `Initial Release`. You may add a description should you wish.
+
+3. Once you have selected `Commit to...` you can then select `Publish Branch` at the top. This will push the branch to GitHub and allow your changes to be compared against the main code.
+
+![GF3exCzXPz](https://github.com/user-attachments/assets/19ef48d2-6ce4-46a0-bdbd-94c8d3bcd61a)
+
+Once published, navigate back to the repository's [main page](https://github.com/GSX-Hub/Profiles). You should see this notification:
+
+![ox6CYKctXY](https://github.com/user-attachments/assets/67eb64a1-7abe-4941-8a0a-1493dde4f3ba)
+
+4. Click `Compare & Pull Request`. Fill out the PR form like the example below:
+
+![fyRlWuymka](https://github.com/user-attachments/assets/7d745862-eba6-4cf9-bef5-5556bacd8967)
+
+> [!IMPORTANT]
+> Change the title of the PR to something sensible. For example: `[ICAO] Developer | Initial Release`
+
+When you are happy, submit the PR by clicking `Create Pull Request`.
+
+🎉Whoop! You've submitted your first profile to GSXHub 🎉
+
+# Checks
+Now you've successfully submitted your first Pull Request with your profile, it requires _at least_ one senior moderator to check and ensure everything complies. They are notified of a new request so there's no need to ping via Discord. If there are any problems, they will contact you within the PR. This can take up to 48 hours depending on their availability.
+
+# Questions?
+Struggling with something? Please contact us via the [GSX Community Discord](https://discord.gg/ubCkJQS6Mj)
