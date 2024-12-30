@@ -50,11 +50,13 @@ Now that we have cloned the repository we can now create the folder which our pr
 1. Navigate to the folder which you selected back in [Clone the Repository](https://github.com/GSX-Hub/Profiles/wiki/Adding-Your-GSX-Profile/_edit#clone-the-repository) step. In my case, this will be `Documents\GitHub\Profiles`.
 
 You should be presented with the repository files such as `availprofiles.json` and the `Airports` folder.
+
 ![explorer_irBTOL4F8c](https://github.com/user-attachments/assets/8beacd80-81a4-422f-8947-1cacd055ef7a)
 
 2. Navigate to the `Template` folder and copy the folder named `ICAO (Developer)` to the `Airports` folder. Contained within `ICAO (Developer)` is all the necessary files required to host on GSXHub.
 
 3. Rename the `ICAO (Developer)` you've just copied to `Airports` using the standard format. Examples: `EGNX (Pyreegue)` `EDDM (SimonTricks)`
+
 ![explorer_vstiDpFY33](https://github.com/user-attachments/assets/c4a328ed-55b2-49ad-af64-3f963847e0b0)
 
 For this demonstration, we'll use the example `EFOU (M'M Simulations)`.
