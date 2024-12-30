@@ -128,6 +128,17 @@ A good example for multiple configurations is [EDDM (SimonTricks)](https://githu
 `Information.md` is a markdown file that will display within the application.
 Please refer to this [file]() to see what markdown features are supported.
 
+### Adding your license
+
+As explained within the [licensing agreement](https://github.com/GSX-Hub/Profiles/wiki/Licensing-Agreement) you must choose which license you wish your profile to fall under. 
+
+You must add one of the following lines to the top of your Markdown file:
+
+* `<!--- Licensed Under: CC BY-NC 4.0 --->` = Attribution required; noncommercial use only; modifications allowed.
+* `<!--- Licensed Under: CC BY-NC-ND 4.0 --->` = Attribution required; noncommercial use only; no modifications or derivative works allowed.
+
+Leave the `<!---` and `--->` as this will prevent it being shown via the App. The comment will help GitHub Actions determine if it should allow modifications if they are requested.
+
 ***
 
 ## Ready to Upload?
