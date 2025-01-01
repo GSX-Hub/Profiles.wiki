@@ -3,6 +3,8 @@
 We are very pleased to welcome you on-board!
 We've broken down how to add your profile into very easy steps, so even if you're unfamiliar with how GitHub works we'll walk you through the process.
 
+If this is your 2nd time uploading, follow this guide: [Returning Contributors](https://github.com/GSX-Hub/Profiles/wiki/Returning-Contributors)
+
 <br>
 
 ## Getting Started
