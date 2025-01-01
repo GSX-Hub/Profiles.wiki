@@ -2,8 +2,8 @@
 
 # Contributing
 - ➕ [Adding Your GSX Profile](https://github.com/GSX-Hub/Profiles/wiki/Adding-Your-GSX-Profile)
-- ℹ️ [Contributing](https://github.com/GSX-Hub/Profiles/wiki/Contributing)
 - 😎 [Returning Contributors](https://github.com/GSX-Hub/Profiles/wiki/Returning-Contributors)
+- ℹ️ [Frequently Asked Questions](https://github.com/GSX-Hub/Profiles/wiki/Contributing)
 
 # Help and Support
 - ⚠️ [Conflict Support](https://github.com/GSX-Hub/Profiles/wiki/Conflict-Support)
