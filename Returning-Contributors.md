@@ -27,7 +27,7 @@ We've got you covered so this upload is smoother than the last!
 
 ***
 
-## Syncing Branches
+### 🎓 Syncing Branches
 It's important to ensure both your main and any other working branches of your personal fork are up-to-date.
 
 Navigate to your own fork which can be found via our [main page](https://github.com/GSX-Hub/Profiles)
