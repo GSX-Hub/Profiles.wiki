@@ -10,3 +10,8 @@
 
 # Important Info
 - 📜 [Licensing Agreement](https://github.com/GSX-Hub/Profiles/wiki/Licensing-Agreement)
+
+***
+
+# Maintainers
+- ⚙️ []()
